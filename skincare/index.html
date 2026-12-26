@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Skincare</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Skincare">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:Archivo;font-weight:500;src:url(fonts/archivo-500.woff2) format("woff2")}
+@font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-700.woff2) format("woff2")}
+@font-face{font-family:Archivo;font-weight:800;src:url(fonts/archivo-800.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-weight:400;src:url(fonts/serif-400.woff2) format("woff2")}
+:root{--ink:#F2F0EC;--soft:#A8A49D;--line:#2E2C2A;--red:#FF5A3C;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000;-webkit-text-size-adjust:100%}
+body{background:#000;color:var(--ink);font:400 18px/26px "Source Serif 4",Georgia,serif;min-height:100dvh;-webkit-tap-highlight-color:transparent;
+padding:calc(env(safe-area-inset-top) + 24px) calc(env(safe-area-inset-right) + 20px) calc(env(safe-area-inset-bottom) + 40px) calc(env(safe-area-inset-left) + 20px)}
+main,section{max-width:640px;margin:0 auto}
+h1,h2,h3{font-family:Archivo,sans-serif;text-wrap:balance}
+h1{font-weight:800;font-size:40px;line-height:42px;letter-spacing:-.02em}
+h2{font-weight:700;font-size:20px;line-height:28px}
+.soft{color:var(--soft)}ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.lead{margin-top:8px}
+.week{margin-top:20px;border-top:3px solid var(--red)}
+.week li{padding:16px 0;border-bottom:1px solid var(--line)}
+.top{display:flex;justify-content:space-between;align-items:baseline;font-family:Archivo,sans-serif}
+.top h2{font-size:21px}.top span{font-weight:500;font-size:15px;color:var(--soft)}
+dl{display:grid;grid-template-columns:78px 1fr;gap:4px 0;margin-top:6px}
+dt{font:500 15px/26px Archivo,sans-serif;color:var(--soft)}
+dd{color:var(--soft)}dd b{font:700 18px/26px Archivo,sans-serif;color:var(--red)}
+.now{padding:22px 0 26px!important;border-bottom:3px solid var(--red)!important}
+.now h2{font-weight:800;font-size:40px;line-height:44px;letter-spacing:-.02em}
+.now dl{grid-template-columns:1fr;gap:0;margin-top:12px}.now dt{font-size:16px;margin-top:8px}
+.now dd{color:var(--ink);font-size:23px;line-height:31px}.now dd b{font-size:23px;line-height:31px}
+</style>
+</head>
+<body>
+<main>
+<p class="soft lead">Anything in red is only for that day</p>
+<ul class="week"><li data-day="1"><div class="top"><h2>Monday</h2><span></span></div><dl><dt>Morning</dt><dd>Cleanse, red light, moisturise</dd><dt>Evening</dt><dd>Cleanse, red light, moisturise</dd></dl></li><li data-day="2"><div class="top"><h2>Tuesday</h2><span>Gym</span></div><dl><dt>Morning</dt><dd><b>Trim</b> and <b>scrub</b> at gym, red light, moisturise</dd><dt>Evening</dt><dd>Cleanse, red light, moisturise</dd></dl></li><li data-day="3"><div class="top"><h2>Wednesday</h2><span>Gym, sauna</span></div><dl><dt>Morning</dt><dd>Cleanse, red light, moisturise</dd><dt>Evening</dt><dd>Cleanse, red light, <b>retinal</b>, moisturise</dd></dl></li><li data-day="4"><div class="top"><h2>Thursday</h2><span></span></div><dl><dt>Morning</dt><dd>Cleanse, red light, moisturise</dd><dt>Evening</dt><dd>Cleanse, red light, moisturise</dd></dl></li><li data-day="5"><div class="top"><h2>Friday</h2><span>Gym</span></div><dl><dt>Morning</dt><dd><b>Trim</b> and <b>scrub</b> at gym, red light, moisturise</dd><dt>Evening</dt><dd>Cleanse, red light, moisturise</dd></dl></li><li data-day="6"><div class="top"><h2>Saturday</h2><span>Gym, sauna</span></div><dl><dt>Morning</dt><dd>Cleanse, red light, moisturise</dd><dt>Evening</dt><dd>Cleanse, red light, <b>retinal</b>, moisturise</dd></dl></li><li data-day="0"><div class="top"><h2>Sunday</h2><span>Gym, sauna</span></div><dl><dt>Morning</dt><dd>Cleanse, red light, moisturise</dd><dt>Evening</dt><dd>Cleanse, red light, <b>AHA/BHA peel</b>, moisturise</dd></dl></li></ul>
+</main>
+<script>
+// Today comes first, then the days after it. Until 04:00 it still counts as the evening before.
+const week = document.querySelector('.week');
+let shown = -1;
+function today() {
+  const day = new Date(Date.now() - 4 * 3600000).getDay();
+  if (day === shown) return;
+  shown = day;
+  for (let i = 0; i < 7; i++) {
+    const li = week.querySelector('[data-day="' + (day + i) % 7 + '"]');
+    li.classList.toggle('now', i === 0);
+    week.append(li);
+  }
+}
+today();
+addEventListener('visibilitychange', () => { if (!document.hidden) today(); });
+setInterval(today, 60000);
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Recipes</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Recipes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<style>
+@font-face{font-family:Archivo;font-weight:500;src:url(fonts/archivo-500.woff2) format("woff2")}
+@font-face{font-family:Archivo;font-weight:700;src:url(fonts/archivo-700.woff2) format("woff2")}
+@font-face{font-family:Archivo;font-weight:800;src:url(fonts/archivo-800.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-weight:400;src:url(fonts/serif-400.woff2) format("woff2")}
+:root{--ink:#F2F0EC;--soft:#A8A49D;--line:#2E2C2A;--red:#FF5A3C;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#000;-webkit-text-size-adjust:100%}
+body{background:#000;color:var(--ink);font:400 18px/26px "Source Serif 4",Georgia,serif;min-height:100dvh;-webkit-tap-highlight-color:transparent;
+padding:calc(env(safe-area-inset-top) + 24px) calc(env(safe-area-inset-right) + 20px) calc(env(safe-area-inset-bottom) + 40px) calc(env(safe-area-inset-left) + 20px)}
+main,section{max-width:640px;margin:0 auto}
+h1,h2,h3{font-family:Archivo,sans-serif;text-wrap:balance}
+h1{font-weight:800;font-size:40px;line-height:42px;letter-spacing:-.02em}
+h2{font-weight:700;font-size:20px;line-height:28px}
+.soft{color:var(--soft)}ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+ .list{border-top:3px solid var(--red);margin-top:20px}
+.list a{display:flex;gap:16px;align-items:baseline;padding:14px 0;color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+.list a:active{background:#161514}
+.no,.num{font:700 16px/24px Archivo,sans-serif;color:var(--red);font-variant-numeric:tabular-nums}.no{width:26px;flex:none}
+.list b{display:block;font:700 21px/26px Archivo,sans-serif}.list small{display:block;font-size:16px;line-height:22px;color:var(--soft)}
+.paused{margin-top:36px}.paused .list{border-top:1px solid var(--soft);margin-top:8px}
+.back{position:sticky;top:0;z-index:1;display:block;margin:calc(-24px - env(safe-area-inset-top)) -20px 12px;padding:calc(env(safe-area-inset-top) + 12px) 20px 8px;background:#000;color:var(--ink);font:700 16px/28px Archivo,sans-serif;text-decoration:none}
+.back::before{content:"";display:inline-block;width:9px;height:9px;margin:0 8px 1px 3px;border-left:2.5px solid var(--red);border-bottom:2.5px solid var(--red);transform:rotate(45deg)}
+.num{font-size:20px}h1{margin-top:4px}h1:focus{outline:none}.about{margin-top:12px}
+dl{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;margin-top:22px;padding:16px 0;border-top:3px solid var(--red);border-bottom:1px solid var(--line)}
+dt{font:500 14px/20px Archivo,sans-serif;color:var(--soft)}
+section h2{margin-top:30px;color:var(--red)}
+.ing{margin-top:6px}.ing li{padding:9px 0;border-bottom:1px solid var(--line)}
+.steps{margin-top:12px;display:grid;gap:18px}.steps li{display:flex;gap:14px}.steps span{font:700 18px/26px Archivo,sans-serif;color:var(--red);width:18px;flex:none}
+.note{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:17px;line-height:25px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main id="home">
+<h1>Recipes</h1>
+<ul class="list"><li><a href="#01"><span class="no">01</span><span><b>Chicken Pasta</b><small>775 kcal, 64 g protein</small></span></a></li><li><a href="#02"><span class="no">02</span><span><b>Beef &amp; Rice</b><small>774 kcal, 75 g protein</small></span></a></li><li><a href="#03"><span class="no">03</span><span><b>Greek Chicken</b><small>676 kcal, 68 g protein</small></span></a></li><li><a href="#04"><span class="no">04</span><span><b>Cheeseburger</b><small>746 kcal, 72 g protein</small></span></a></li><li><a href="#05"><span class="no">05</span><span><b>Chicken Tikka</b><small>768 kcal, 66 g protein</small></span></a></li><li><a href="#06"><span class="no">06</span><span><b>Beef Taco</b><small>738 kcal, 69 g protein</small></span></a></li><li><a href="#07"><span class="no">07</span><span><b>Peri-Peri Chicken</b><small>733 kcal, 61 g protein</small></span></a></li><li><a href="#08"><span class="no">08</span><span><b>Chilli Con Carne</b><small>761 kcal, 70 g protein</small></span></a></li><li><a href="#10"><span class="no">10</span><span><b>Beef &amp; Sweet Potato</b><small>741 kcal, 75 g protein</small></span></a></li><li><a href="#12"><span class="no">12</span><span><b>Ragù Bolognese</b><small>829 kcal, 73 g protein</small></span></a></li></ul>
+<div class="paused"><h2>Paused for now</h2><ul class="list"><li><a href="#09"><span class="no">09</span><span><b>Chicken Caesar</b><small>756 kcal, 72 g protein</small></span></a></li></ul></div>
+</main>
+<section id="r01" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">01</p>
+<h1 tabindex="-1">Chicken Pasta Bowl</h1>
+<p class="soft about">Rigatoni, chicken and butter beans in a creamy cottage cheese and parmesan sauce, with courgette, peas, spinach and a little lemon.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>775 kcal, 64 g protein</dd></div><div><dt>Preparation</dt><dd>10 min</dd></div><div><dt>Cooking</dt><dd>35 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1 kg chicken breast (about 4 large), whole</li><li>4 white onions, chopped</li><li>4 garlic cloves, crushed</li><li>800 g butter beans (2 jars), liquid kept</li><li>4 large courgettes, sliced into rounds</li><li>720 g rigatoni (2 bags)</li><li>400 g frozen petits pois</li><li>400 g baby spinach</li><li>400 g cottage cheese</li><li>160 g parmesan, finely grated</li><li>1 lemon, zested</li><li>Spray oil, garlic granules, salt and black pepper</li><li>Chilli flakes (optional)</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Air-fry the chicken breasts whole at 200 °C for 18–22 min, turning halfway (two batches if needed).</p></li><li><span>2</span><p>Boil a large pan of salted water. Fry the onions until soft, adding the garlic and 600 g of the beans for the last 3 min. Keep the bean liquid.</p></li><li><span>3</span><p>Rest the chicken. Air-fry the courgettes.</p></li><li><span>4</span><p>Boil the rigatoni for 11–12 min, adding the peas for the last 2. Lift them out, blanch the spinach in the same water for 30 seconds and squeeze it dry. Keep a mug of pasta water. Slice the chicken.</p></li><li><span>5</span><p>Blend the cottage cheese, half the parmesan, the last 200 g of beans and the bean liquid. Stir in the lemon zest and pepper.</p></li><li><span>6</span><p>Over a low heat, stir everything together in your largest pan (or two), loosening with pasta water.</p></li><li><span>7</span><p>Fill 8 boxes and top with the rest of the parmesan. Eat 4 over the next 2 days; cool and freeze the other 4.</p></li></ol>
+<p class="soft note">Freeze 4 within 2 h, one per labelled box. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r02" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">02</p>
+<h1 tabindex="-1">Beef &amp; Rice Bowl</h1>
+<p class="soft about">Chimichurri-spiced lean mince over sushi rice with black beans, a fried egg, avocado and a chimichurri yoghurt dressing.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>774 kcal, 75 g protein</dd></div><div><dt>Preparation</dt><dd>10 min</dd></div><div><dt>Cooking</dt><dd>20 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.8 kg 5% beef mince</li><li>160 g sushi rice (dry), as 4 × 40 g frozen bags</li><li>800 g black beans (2 jars), drained, 8 tbsp of the liquid kept</li><li>4 white onions, sliced</li><li>2 beef stock cubes</li><li>2 packs (28 g) Capsicana Argentinian Herby Chimichurri seasoning</li><li>For the 4 fresh: 4 eggs, 2 avocados</li><li>Dressing: 200 g 0% Greek yoghurt</li><li>Spray oil</li><li>Black pepper</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Thaw a 40 g rice bag in the fridge the night before each fresh meal.</p></li><li><span>2</span><p>Air-fry the mince at 200 °C for 12 minutes, breaking it up halfway.</p></li><li><span>3</span><p>Stir in the sliced onions and the seasoning, keeping back 2 tsp, then air-fry for 6–8 minutes more.</p></li><li><span>4</span><p>Dissolve the stock cubes in 400 ml boiling water in a large bowl. Tip in the mince, beans, bean liquid and pepper, and stir until glossy.</p></li><li><span>5</span><p>Box 4 portions of the mince with no rice, cool and freeze them.</p></li><li><span>6</span><p>For the 4 fresh: rice, mince and a fried egg each. Mix the yoghurt with the kept-back seasoning in pots; slice half an avocado over each just before eating.</p></li></ol>
+<p class="soft note">Freeze 4 within 2 h, one per labelled box; rice, egg, avocado and dressing go on fresh. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r03" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">03</p>
+<h1 tabindex="-1">Greek Chicken Bowl</h1>
+<p class="soft about">Lemon and oregano chicken with orzo, courgette, roast peppers, red onion, tomatoes, feta and anchovies. Olives on the side.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>676 kcal, 68 g protein</dd></div><div><dt>Preparation</dt><dd>15 min</dd></div><div><dt>Cooking</dt><dd>35 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.6 kg chicken breast (about 8), whole</li><li>400 g orzo (dry)</li><li>4 large courgettes, sliced into rounds</li><li>400 g frozen petits pois</li><li>900 g tomatoes, chopped</li><li>4 roasted red peppers (jar), sliced</li><li>4 red onions, in wedges</li><li>320 g light feta</li><li>2 × 50 g tins anchovies</li><li>20 ml olive oil</li><li>2 lemons</li><li>2 garlic cloves, crushed</li><li>Dried oregano and black pepper</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Marinate the chicken whole in the lemon zest, half the juice, the garlic, oregano and pepper for 15 minutes, or overnight.</p></li><li><span>2</span><p>Air-fry the chicken at 200 °C for 18–22 minutes in two batches, turning halfway. Rest, then slice.</p></li><li><span>3</span><p>While it rests, air-fry the onion wedges and courgette rounds at 200 °C for 12–15 minutes. Slice the jarred peppers.</p></li><li><span>4</span><p>Boil the orzo for 9 minutes, adding the peas for the last 2. Drain, keeping a mug of the water.</p></li><li><span>5</span><p>Stir the olive oil, the rest of the lemon juice and a splash of the orzo water through the orzo.</p></li><li><span>6</span><p>Build 8 boxes: orzo, vegetables, chicken, tomatoes, feta and anchovies. Eat 4; cool and freeze 4 whole.</p></li></ol>
+<p class="soft note">Olives: about 20 g a portion on the side on fresh days; add them on your Today page. No added salt. Freeze 4 within 2 h, labelled. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r04" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">04</p>
+<h1 tabindex="-1">Cheeseburger Bowl</h1>
+<p class="soft about">Everything in a cheeseburger but the bun: crisp potatoes, seasoned mince, cheddar, gherkins and burger sauce.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>746 kcal, 72 g protein</dd></div><div><dt>Preparation</dt><dd>10 min</dd></div><div><dt>Cooking</dt><dd>40 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.8 kg 5% beef mince</li><li>400 g white onion, chopped</li><li>2.4 kg potatoes, cubed</li><li>For the 4 fresh: 140 g reduced-fat mature cheddar</li><li>300 g lettuce, shredded</li><li>300 g cherry tomatoes</li><li>120 g gherkins, sliced</li><li>Burger seasoning: smoked paprika, garlic and onion granules, salt, pepper</li><li>Spray oil</li><li>Sauce: 200 g 0% Greek yoghurt, 60 g ketchup or BBQ sauce, 20 g American mustard</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Spray the potatoes with oil, season and roast at 220 °C for 35–40 minutes (or air-fry at 200 °C for 20–25), in two batches, shaking halfway.</p></li><li><span>2</span><p>Brown the mince with the onion and seasoning over a high heat for 10–12 minutes.</p></li><li><span>3</span><p>Stir the yoghurt, ketchup (or BBQ sauce) and mustard together with a spoonful of chopped gherkin.</p></li><li><span>4</span><p>Box 4 portions of mince and potatoes with nothing on top, cool and freeze them.</p></li><li><span>5</span><p>Divide the rest between 4 boxes and grate over the cheddar. Pack the lettuce, tomatoes, gherkins and sauce separately and add them cold just before eating.</p></li></ol>
+<p class="soft note">Freeze 4 within 2 h, labelled; cheese, salad and sauce go on fresh, and the potatoes crisp up in the air fryer. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r05" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">05</p>
+<h1 tabindex="-1">Chicken Tikka Bowl</h1>
+<p class="soft about">Tikka masala chicken simmered with tomatoes, butter beans, spinach and peas, over sushi rice.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>768 kcal, 66 g protein</dd></div><div><dt>Preparation</dt><dd>10 min + marinating</dd></div><div><dt>Cooking</dt><dd>35 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.6 kg chicken breast, diced</li><li>3 Patak&#x27;s Tikka Masala paste pots (70 g each)</li><li>Juice of 1 lemon (marinade)</li><li>400 g Brooklea 0% Authentic Greek yoghurt (marinade)</li><li>700 g Mutti passata (1 bottle)</li><li>1 jar (570 g) Bold Bean Co butter beans, with its stock</li><li>600 g sushi rice (dry): 8 × 75 g portions</li><li>400 g spinach</li><li>400 g frozen petits pois</li><li>3 white onions, sliced</li><li>2 garlic cloves, 30 g ginger; frozen red chilli to serve</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Marinate the chicken in yoghurt, two paste pots and lemon juice overnight and take a portion of rice out of the freezer</p></li><li><span>2</span><p>Sautee the onion, garlic, grated ginger until brown then add the remaining sauce pot</p></li><li><span>3</span><p>Air fry the chicken in batches on the broiler setting for 8 minutes</p></li><li><span>4</span><p>Add the passata and butter beans to the onion mix, then simmer until the sauce thickens. Add the chicken and warm through</p></li><li><span>5</span><p>Microwave the portion of rice with a splash of water until steaming hot</p></li><li><span>6</span><p>Wilt in the spinach and then add the peas.</p></li><li><span>7</span><p>Portion the curry with no rice, cool and freeze them. When serving grate a frozen chilli as required to spice level.</p></li></ol>
+<p class="soft note">Freeze 4 within 2 h, labelled, sauce and all; the rice is bagged with the cook. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r06" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">06</p>
+<h1 tabindex="-1">Beef Taco Bowl</h1>
+<p class="soft about">Taco-spiced mince over lime rice with black beans, charred corn, salsa, cheddar and avocado.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>738 kcal, 69 g protein</dd></div><div><dt>Preparation</dt><dd>10 min</dd></div><div><dt>Cooking</dt><dd>15 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.6 kg 5% beef mince</li><li>Taco seasoning</li><li>200 g sushi rice (dry), as 4 × 50 g frozen bags</li><li>800 g black beans, drained</li><li>400 g sweetcorn</li><li>For the 4 fresh: 300 g tomato salsa</li><li>200 g lettuce, shredded</li><li>120 g red onion, finely sliced</li><li>80 g reduced-fat mature cheddar</li><li>1 avocado (about 120 g)</li><li>200 g 0% Greek yoghurt</li><li>2 limes</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Thaw a 50 g rice bag in the fridge the night before each fresh meal, then stir through a little lime zest and juice.</p></li><li><span>2</span><p>Brown the mince over a high heat for 8–10 minutes. Add the taco seasoning and a splash of water and simmer for 2 minutes.</p></li><li><span>3</span><p>Warm the beans. Char the sweetcorn in a dry pan for 4–5 minutes.</p></li><li><span>4</span><p>Box 4 portions of mince, beans and corn with no rice, cool and freeze them.</p></li><li><span>5</span><p>For the 4 fresh: rice, mince, beans and corn, with cheddar grated over. Pack the lettuce, onion, salsa and yoghurt (with the rest of the lime) separately; avocado just before eating.</p></li></ol>
+<p class="soft note">Freeze 4 within 2 h, labelled; rice, salsa, salad, cheese, avocado and yoghurt go on fresh. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r07" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">07</p>
+<h1 tabindex="-1">Peri-Peri Chicken Bowl</h1>
+<p class="soft about">Peri-peri chicken with sweet potato wedges, charred corn and a crunchy yoghurt slaw.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>733 kcal, 61 g protein</dd></div><div><dt>Preparation</dt><dd>15 min + marinating</dd></div><div><dt>Cooking</dt><dd>35 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.6 kg chicken breast</li><li>280 g peri-peri sauce (240 g marinade, 40 g drizzle)</li><li>2.6 kg sweet potato, in wedges</li><li>60 ml olive oil</li><li>800 g frozen sweetcorn</li><li>For the 4 fresh: 300 g red cabbage, shredded</li><li>200 g carrot, grated</li><li>300 g 0% Greek yoghurt (200 g slaw, 100 g drizzle)</li><li>1 lemon</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Get the first tray of wedges in, then coat the chicken in 240 g peri-peri sauce. Marinate while the oven works, or overnight.</p></li><li><span>2</span><p>Toss the wedges with the oil and salt and roast at 220 °C for 30–35 minutes, in two or three trays.</p></li><li><span>3</span><p>Griddle the chicken for 5–6 minutes a side (or roast it for 20 minutes). Rest, then slice.</p></li><li><span>4</span><p>Char the sweetcorn in a dry pan for 4–5 minutes.</p></li><li><span>5</span><p>Box 4 portions of chicken, wedges and corn, cool and freeze them.</p></li><li><span>6</span><p>Make half the slaw tonight and half tomorrow: cabbage and carrot with the yoghurt, lemon and salt. Stir the drizzle; keep both separate.</p></li></ol>
+<p class="soft note">Freeze 4 within 2 h, labelled; slaw and drizzle are made fresh, and the wedges crisp up in the air fryer. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r08" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">08</p>
+<h1 tabindex="-1">Chilli Con Carne Bowl</h1>
+<p class="soft about">A thick beef and kidney bean chilli over sushi rice, with cheddar and cool yoghurt.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>761 kcal, 70 g protein</dd></div><div><dt>Preparation</dt><dd>10 min</dd></div><div><dt>Cooking</dt><dd>45 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.6 kg 5% beef mince</li><li>400 g red onion, chopped</li><li>4 roasted red peppers (jar), diced</li><li>4 garlic cloves, crushed</li><li>4 × 400 g tins chopped tomatoes</li><li>800 g kidney beans, drained</li><li>120 g tomato purée</li><li>4 beef stock cubes</li><li>Chilli powder, cumin and smoked paprika, about 4 tsp each</li><li>240 g sushi rice (dry), as 4 × 60 g frozen bags</li><li>For the 4 fresh: 80 g reduced-fat mature cheddar</li><li>200 g 0% Greek yoghurt</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Thaw a 60 g rice bag in the fridge the night before each fresh meal.</p></li><li><span>2</span><p>In your largest pan, brown the mince over a high heat for 10 minutes. Add the onion and garlic and cook for 5 minutes more.</p></li><li><span>3</span><p>Stir in the spices and tomato purée for 1 minute.</p></li><li><span>4</span><p>Add the tomatoes, jarred peppers, crumbled stock cubes and 300 ml water. Simmer with the lid ajar for 30 minutes, stirring now and then.</p></li><li><span>5</span><p>Add the kidney beans for the last 10 minutes. It should be thick, not soupy.</p></li><li><span>6</span><p>Box 4 portions of chilli with no rice, cool and freeze them. Build the other 4 with rice and 20 g cheddar each; yoghurt in a pot.</p></li></ol>
+<p class="soft note">Get it on straight away: it needs 45 minutes. Freeze 4 within 2 h, labelled; add a 60 g rice bag to each when you eat it. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r09" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">09</p>
+<h1 tabindex="-1">Chicken Caesar Bowl</h1>
+<p class="soft about">Garlic and lemon chicken with roast new potatoes, sourdough croutons, soft eggs, anchovies and a light Caesar dressing.</p>
+<dl><div><dt>Makes</dt><dd>8 portions</dd></div><div><dt>Per portion</dt><dd>756 kcal, 72 g protein</dd></div><div><dt>Preparation</dt><dd>15 min</dd></div><div><dt>Cooking</dt><dd>35 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.4 kg chicken breast</li><li>1.2 kg new potatoes, halved</li><li>400 g sourdough</li><li>1 kg romaine lettuce</li><li>8 eggs</li><li>160 g parmesan (120 g shaved, 40 g dressing)</li><li>4 × 50 g tins anchovies</li><li>Garlic, lemon, black pepper</li><li>Dressing: 600 g 0% Greek yoghurt, 40 ml olive oil, 40 g Dijon, 80 ml lemon juice, 2 garlic cloves, a dash of Worcestershire</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Season the chicken with garlic, lemon and pepper and roast at 200 °C for 20–22 minutes. Rest, then slice.</p></li><li><span>2</span><p>Roast the potatoes alongside for 35 minutes.</p></li><li><span>3</span><p>Tear the sourdough into chunks, spray with oil and bake for the last 8–10 minutes, until golden.</p></li><li><span>4</span><p>Boil the eggs for 7 minutes, cool in cold water and peel.</p></li><li><span>5</span><p>Blend the dressing with 4 chopped anchovies and the 40 g parmesan.</p></li><li><span>6</span><p>Box the chicken, potatoes and eggs. Keep the lettuce, croutons, anchovies, parmesan and dressing apart until eating.</p></li></ol>
+<p class="soft note">Croutons stay crisp in a separate tub.</p>
+</section>
+<section id="r10" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">10</p>
+<h1 tabindex="-1">Beef &amp; Sweet Potato Bowl</h1>
+<p class="soft about">Air-fried lean mince with sweet potato, black beans, a fried egg, avocado and a smoky yoghurt dressing.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>741 kcal, 75 g protein</dd></div><div><dt>Preparation</dt><dd>10 min</dd></div><div><dt>Cooking</dt><dd>35 min</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.8 kg 5% beef mince</li><li>1 kg sweet potato, cubed</li><li>800 g black beans (2 jars), drained, 8 tbsp of the liquid kept</li><li>4 white onions, sliced</li><li>2 beef stock cubes</li><li>For the 4 fresh: 4 eggs, 2 avocados</li><li>Dressing: 200 g 0% Greek yoghurt</li><li>Smoked paprika</li><li>Ground cumin</li><li>Garlic granules</li><li>Spray oil</li><li>Black pepper</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Toss the sweet potato in spray oil, a pinch of paprika and pepper. Air-fry at 200 °C for 18–20 minutes in batches, shaking halfway, then lift it out.</p></li><li><span>2</span><p>Air-fry the mince at 200 °C for 12 minutes in two batches with the paprika, cumin and garlic granules (keep back ½ tsp of each), breaking it up halfway.</p></li><li><span>3</span><p>Add the onions for the last 6–8 minutes.</p></li><li><span>4</span><p>Dissolve the stock cubes in 400 ml boiling water in a large bowl. Stir in the mince, onions, beans, bean liquid and pepper.</p></li><li><span>5</span><p>Box 4 portions of mince and sweet potato, cool and freeze them.</p></li><li><span>6</span><p>For the 4 fresh: a fried egg each, the yoghurt mixed with the kept-back spices in pots, and half an avocado sliced over just before eating.</p></li></ol>
+<p class="soft note">Freeze 4 within 2 h, labelled; eggs, avocado and dressing go on fresh, and the sweet potato crisps up in the air fryer. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<section id="r12" hidden>
+<a class="back" href="#">All recipes</a>
+<p class="num">12</p>
+<h1 tabindex="-1">Ragù Bolognese Bowl</h1>
+<p class="soft about">Slow-simmered beef and pancetta ragù in the Bologna style, tossed through egg tagliatelle with peas and parmesan.</p>
+<dl><div><dt>Makes</dt><dd>8, freeze 4</dd></div><div><dt>Per portion</dt><dd>829 kcal, 73 g protein</dd></div><div><dt>Preparation</dt><dd>20 min</dd></div><div><dt>Cooking</dt><dd>2½ hours</dd></div></dl>
+<h2>Ingredients</h2>
+<ul class="ing"><li>1.6 kg 5% beef mince, coarse if you can get it</li><li>300 g pancetta cubes</li><li>200 g chicken livers, finely chopped</li><li>240 g each onion, carrot and celery, finely chopped</li><li>187 ml red wine</li><li>700 g Mutti passata (1 bottle)</li><li>4 tbsp tomato purée</li><li>300 ml semi-skimmed milk</li><li>1 beef stock cube</li><li>400 g frozen petits pois, blanched</li><li>Dried egg tagliatelle, 60 g a bowl, cooked fresh</li><li>80 g parmesan, grated</li><li>Salt, pepper, a pinch of nutmeg</li></ul>
+<h2>Method</h2>
+<ol class="steps"><li><span>1</span><p>Melt the pancetta in its own fat in your largest heavy pan. Add the hand-chopped onion, carrot and celery and soften gently for 10 minutes without browning.</p></li><li><span>2</span><p>Raise the heat, add the beef and the livers and break them up. Brown it for about 10 minutes, then add the wine and let it evaporate.</p></li><li><span>3</span><p>Stir in the purée, passata and the stock cube in 300 ml hot water. Cover and simmer gently for 2 hours, adding hot water if it catches. Halfway, add the milk.</p></li><li><span>4</span><p>Season with salt, pepper and nutmeg: it should be thick, glossy and a deep maroon. Blanch the peas in boiling water for 2 minutes, drain and stir them in at the end.</p></li><li><span>5</span><p>Box 8 portions of ragù on its own. Keep 4 in the fridge for the next 2 days; cool and freeze the other 4.</p></li><li><span>6</span><p>Each meal: boil 60 g tagliatelle for 1 minute less than the pack says, toss with a reheated portion of ragù and a splash of pasta water, and top with 10 g parmesan.</p></li></ol>
+<p class="soft note">Based on the Accademia Italiana della Cucina recipe (2023), lightened. Freeze 4 ragù portions within 2 h, labelled; tagliatelle and parmesan are always fresh. From frozen: thaw in the fridge overnight, eat within 24 h and reheat once, until steaming hot.</p>
+</section>
+<script>
+const home = document.getElementById('home'), cards = [...document.querySelectorAll('section')];
+let listAt = 0;
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+function show(first) {
+  const card = document.getElementById('r' + location.hash.slice(1));
+  if (!home.hidden && card) listAt = scrollY;
+  home.hidden = !!card;
+  cards.forEach(c => { c.hidden = c !== card; });
+  scrollTo(0, card ? 0 : listAt);
+  if (card && !first) card.querySelector('h1').focus({ preventScroll: true });
+}
+addEventListener('hashchange', () => show(false));
+show(true);
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
